@@ -19,8 +19,6 @@
 
 🌐 Learning Frontend Development and building web projects.
 
-🤖 Exploring Artificial Intelligence and Large Language Models (LLMs).
-
 🔐 Interested in Cybersecurity and emerging technologies.
 
 🧩 Practicing Data Structures & Algorithms.
